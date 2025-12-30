@@ -1,0 +1,119 @@
+{
+  "original": {
+    "analysis": {
+      "category": "Abaya Dress",
+      "color_pattern": "Solid Grey",
+      "style": "Elegant, Modest, Formal, Contemporary with Pearl Details"
+    },
+    "main_item_search_query": "Grey satin finish modest maxi dress with pearl embellished neckline and bell sleeves, wrap waist detail",
+    "recommendations": [
+      {
+        "category": "Footwear",
+        "search_query": "Silver metallic strappy high heels"
+      },
+      {
+        "category": "Handbag",
+        "search_query": "Silver or grey clutch bag with pearl accents"
+      },
+      {
+        "category": "Jewelry",
+        "search_query": "Small pearl stud earrings"
+      }
+    ]
+  },
+  "translated": {
+    "analysis": {
+      "category": "Abaya Dress",
+      "color_pattern": "Solid Grey",
+      "style": "Elegant, Modest, Formal, Contemporary with Pearl Details"
+    },
+    "main_item_search_query": "Grey satin finish modest maxi dress with pearl embellished neckline and bell sleeves, wrap waist detail",
+    "main_item_search_query_fa": "Grey satin finish modest maxi dress with pearl embellished neckline and bell sleeves, wrap waist detail",
+    "recommendations": [
+      {
+        "category": "Footwear",
+        "search_query": "Silver metallic strappy high heels",
+        "search_query_fa": "Silver metallic strappy high heels",
+        "products": [
+          {
+            "title": "کفش مجلسی زنانه برنداروپایی بهترین جنس",
+            "link": "https://basalam.com/p/22236714"
+          },
+          {
+            "title": "صندل پاشنه نوک تیز",
+            "link": "https://basalam.com/p/5859436"
+          },
+          {
+            "title": "تک بند ده سانتی",
+            "link": "https://basalam.com/p/20589860"
+          }
+        ]
+      },
+      {
+        "category": "Handbag",
+        "search_query": "Silver or grey clutch bag with pearl accents",
+        "search_query_fa": "Silver or grey clutch bag with pearl accents",
+        "products": [
+          {
+            "title": "دهانه قاب دار مجلسی",
+            "link": "https://basalam.com/p/12973255"
+          },
+          {
+            "title": "کراپ ساده کراپ فری سایز کراپ مرواریدی21",
+            "link": "https://basalam.com/p/25543427"
+          },
+          {
+            "title": "کیف موبایل مرواریدی",
+            "link": "https://basalam.com/p/24271935"
+          }
+        ]
+      },
+      {
+        "category": "Jewelry",
+        "search_query": "Small pearl stud earrings",
+        "search_query_fa": "Small pearl stud earrings",
+        "products": [
+          {
+            "title": "گوشواره میخی طرح مروارید کد 08",
+            "link": "https://basalam.com/p/27861958"
+          },
+          {
+            "title": "گوشواره مرواریدی میخی سوارسکی در سایزهای مختلف",
+            "link": "https://basalam.com/p/25848598"
+          },
+          {
+            "title": "گل گوش گوی",
+            "link": "https://basalam.com/p/27874722"
+          }
+        ]
+      }
+    ],
+    "main_item_products": [
+      {
+        "title": "لباس مجلسی زنانه ساتن آمریکایی مدل یگانه",
+        "link": "https://basalam.com/p/11375221",
+        "image_url": "https://statics.basalam.com/public-15/users/7oby6E/12-11/lWUUHaPZqdYdhTOdNoEgJvHRMXZZSNbTDacYij6jQvEirgNULO.jpg"
+      },
+      {
+        "title": "لباس مجلسی زنانه مدل شیوا.مجلسی ",
+        "link": "https://basalam.com/p/26050517",
+        "image_url": "https://statics.basalam.com/public-136/users/DwqbBG/10-08/WOG9mZ1azwzXB2CnygBz2IZgtQdK48IDVP8kNvRYDFAbyscKhY.jpg"
+      },
+      {
+        "title": "شومیز مجلسی بلند زنانه الیزه ترک کد 13400",
+        "link": "https://basalam.com/p/11780068",
+        "image_url": "https://statics.basalam.com/public-34/users/4J8PJ/09-11/tf3uxZbKslTPy2tPZzfZTVDWAMzWf9IobpZFR930RbSNFO2CcC.jpg"
+      },
+      {
+        "title": "پیراهمن ماکسی مجلسی زنانه مدل ملیکا کله غازی",
+        "link": "https://basalam.com/p/30371852",
+        "image_url": "https://statics.basalam.com/public-146/users/aoj35P/11-10/yLLFIuJyMHq7eC5azikLINzhEZgXYsfNASlj1MfbzIeFlr2t9Z.jpg"
+      },
+      {
+        "title": "مانتو عبایی",
+        "link": "https://basalam.com/p/8111086",
+        "image_url": "https://statics.basalam.com/public-9/users/7o5Yl5/06-16/luwNNhrsON2lRlZZ3ICkwunutDBm3lv6scQBmRU4lxKrU1Xqei.jpg"
+      }
+    ]
+  }
+}

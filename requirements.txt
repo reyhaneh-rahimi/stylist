@@ -1,0 +1,8 @@
+# وابستگی‌های اصلی SmartStyle
+Pillow>=10.0.0
+google-generativeai>=0.3.0
+requests>=2.31.0
+
+# برای نسخه Streamlit (اختیاری)
+streamlit>=1.28.0
+
